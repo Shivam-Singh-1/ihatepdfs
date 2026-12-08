@@ -159,6 +159,9 @@ for (const path of ["", ...paths]) {
   title += " | ihatepdfs";
   const esc = (s) => s.replaceAll("&", "&amp;").replaceAll('"', "&quot;");
   const meta =
+    (path === ""
+      ? '<meta name="google-site-verification" content="iOe74h5_r1Qn7CHaU7dlLrO-yaIml3PY7NiKgZ0AzUE" />'
+      : "") +
     "<title>" +
     title +
     '</title><meta name="description" content="' +
