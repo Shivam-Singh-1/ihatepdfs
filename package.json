@@ -1,0 +1,32 @@
+{
+  "name": "ihatepdfs",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "test": "node tests/browser.mjs",
+    "build": "vite build && node apps/web/src/ssg.mjs && node scripts/offline.mjs",
+    "start": "vite preview --host 127.0.0.1 --port 4173",
+    "build:public": "node scripts/public-build.mjs",
+    "test:seo": "node tests/seo.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "module",
+  "dependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "fflate": "^0.8.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^7.0.2",
+    "vite": "^6.4.6",
+    "zustand": "^5.1.0"
+  },
+  "private": "true",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "binaryen": "^132.0.0",
+    "prettier": "^3.10.2"
+  }
+}
